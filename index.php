@@ -167,7 +167,7 @@ $review = db()->query(
                     <p class="main_p">90% наших участников приходят по личной<br>рекомендации от друзей.</p>
                     <a href="reviews.php"><button class="button" type="button">Читать отзывы</button></a>
                 </div>
-                <div id="main_img3" class="main_img" style="background-image:url('image/otzyv.png')">
+                <div id="main_img3" class="main_img" style="background-image:url('image/otzyv.jpg')">
                     <p class="data">Отзыв<br><span><?= e($review['name']) ?></span></p>
                     <div class="main_img_arrow">
                         <p><?= nl2br(e(mb_substr($review['text'], 0, 60))) ?>…</p>
